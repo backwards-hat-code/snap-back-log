@@ -1,7 +1,7 @@
 {
   "name": "@backwards-hat/snap-back-log",
   "version": "1.0.0",
-  "description": "",
+  "description": "A browser-first logger designed for production apps. It features **Auto-Expiration** (debug flags turn themselves off), **Startup Tracing**, and granular **Location Filtering**.",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
