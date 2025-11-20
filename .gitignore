@@ -1,0 +1,23 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build Outputs (We don't commit compiled code, only source)
+dist
+coverage
+
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE Settings (Optional, but good practice)
+.vscode
+.idea
+
+# PRIVATE - Do not commit
+# This will ignore your notes folder
+private/
+
+# NPM PACK files
+*.tgz
